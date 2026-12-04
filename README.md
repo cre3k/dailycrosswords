@@ -30,4 +30,5 @@
 nyt-pirate — Spring Boot приложение
 postgres-db — PostgreSQL база данных
 
-После запуска приложение будет доступно на порту 9090 `http://localhost:9090`
+По умолчанию приложение доступно по адресу `http://localhost:9090`.
+Чтобы изменить порт на хосте, запустите приложение через  `HOST_PORT=8080 docker compose up --build`.

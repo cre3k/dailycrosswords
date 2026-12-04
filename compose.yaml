@@ -3,7 +3,7 @@ services:
     build: .
     container_name: nyt-pirate
     ports:
-      - "9090:9090"
+      - "${HOST_PORT:-9090}:9090"
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/crossword
       SPRING_DATASOURCE_USERNAME: postgres
